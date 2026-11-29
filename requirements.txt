@@ -1,0 +1,8 @@
+requests
+finpy-tse
+matplotlib
+pandas
+lxml
+beautifulsoup4
+html5lib
+jdatetime
