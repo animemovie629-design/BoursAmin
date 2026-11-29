@@ -19,7 +19,7 @@ except ImportError:
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("bot")
 
-TOKEN = os.environ.get("BOT_TOKEN", "965145901:1CZH6pGPMczZQneWQcTiVW_JgR3K5G6ISuM").strip()
+TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 BASE_URL = "https://" + "tapi." + "bale.ai/bot" + TOKEN
 POOL = ThreadPoolExecutor(max_workers=8)
 
